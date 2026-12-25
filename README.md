@@ -144,3 +144,28 @@ npm run build
 - Replaced sequential `countDocuments()` stats calls with a single `$facet` aggregation pipeline.
 - Upgraded `followUpDate` validation so `null` explicitly clears reminders instead of coercing to Unix epoch `1970-01-01`.
 - Added multi-user JWT authentication, audit timeline subdocuments, interview round management, Kanban drag-and-drop, Recharts analytics, CSV import/export with formula injection neutralization, and automated unit tests.
+
+---
+
+## AI Development Experience
+
+Tools used: Code0 (with an OpenRouter free model)
+
+### Code0 activities
+
+| Activity | How Code0 helped | What was verified | Outcome |
+| :--- | :--- | :--- | :--- |
+| Planning | Suggested a plan and folder structure | Reviewed it and found it too large, with wrong status values and unneeded auth | Simplified the plan for v1 |
+| Backend generation | Generated the model, routes, controller and error handler | Ran the server and confirmed the MongoDB connection | Working CRUD and stats API for v1 |
+| Writing files | Created the backend files in the repository | Ran npm install and npm start; corrected the cors version to ^2.8.5 | Backend committed and pushed |
+| Frontend v1 | Generated the React components and API client | Ran the app and found a blank page and import errors | Fixed with help from Claude |
+
+### Other tools
+
+- **Claude:** setup guidance, debugging fixes.
+
+## Known Limitations
+
+- No email or push reminders for follow-ups.
+- Automated tests are unit tests only; there are no end-to-end tests.
+- The demo workspace is shared, so its data can be changed by anyone using it.
