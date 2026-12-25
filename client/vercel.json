@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://job-tracker-wo1u.onrender.com/api/:path*" }
+  ]
+}
