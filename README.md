@@ -2,6 +2,9 @@
 
 A full-stack **MERN** application for tracking job applications, managing interview rounds on a drag-and-drop Kanban board, visualizing conversion analytics, and staying ahead of recruiter follow-ups.
 
+
+**Live demo:** https://job-tracker-ashy-ten.vercel.app
+
 ---
 ## Screenshots
 
