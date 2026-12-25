@@ -3,6 +3,20 @@
 A full-stack **MERN** application for tracking job applications, managing interview rounds on a drag-and-drop Kanban board, visualizing conversion analytics, and staying ahead of recruiter follow-ups.
 
 ---
+## Screenshots
+
+### Sign In
+![Sign in page](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Applications
+![Applications list](screenshots/applications.png)
+
+### Add Application
+![Add application form](screenshots/form.png)
+
 
 ## Highlights & Features
 
